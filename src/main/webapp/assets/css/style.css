@@ -1,0 +1,1055 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0d0d0f;
+    color: white;
+}
+
+/* Layout */
+
+.main-container {
+    display: flex;
+}
+
+/* Sidebar */
+
+/* Sidebar */
+
+.sidebar{
+    width:240px;
+
+    background:#111114;
+
+    min-height:100vh;
+
+    padding:30px 20px;
+
+    position:fixed;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* Logo */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    margin-bottom:50px;
+
+    font-size:30px;
+    font-weight:bold;
+}
+
+.logo-img{
+    width:52px;
+    height:52px;
+
+    object-fit:contain;
+}
+
+/* Menu */
+
+.sidebar-menu{
+    width:100%;
+
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.sidebar-menu a{
+    width:100%;
+
+    padding:16px 20px;
+
+    border-radius:14px;
+
+    background:#18181c;
+
+    color:#cccccc;
+
+    text-decoration:none;
+
+    font-size:20px;
+
+    transition:0.3s;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* Hover */
+
+.sidebar-menu a:hover{
+    background:#232329;
+
+    color:white;
+
+    transform:translateX(4px);
+}
+
+/* Active */
+
+.sidebar-menu a.active{
+    background:#0078f2;
+
+    color:white;
+
+    font-weight:bold;
+}
+
+.sidebar-menu a:hover {
+    color: white;
+}
+
+/* Main content */
+
+.content {
+    margin-left: 240px;
+    width: calc(100% - 240px);
+    padding: 25px;
+}
+
+/* Topbar */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.search-bar input {
+    width: 300px;
+    padding: 12px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    background-color: #1f1f25;
+    color: white;
+}
+
+/* Games */
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.game-card {
+    background-color: #18181c;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+}
+
+.game-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    background-color: #2a2a2f;
+}
+
+.game-info {
+    padding: 15px;
+}
+
+.game-title {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.game-category {
+    color: #999;
+    margin-bottom: 10px;
+}
+
+.game-price {
+    color: #00ff99;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.buy-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #0078f2;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.buy-btn:hover {
+    background-color: #0062c4;
+}
+
+.game-card{
+    background-color:#18181c;
+    border-radius:12px;
+    overflow:hidden;
+
+    transition:0.3s;
+
+    cursor:pointer;
+}
+
+.game-card:hover{
+    transform:translateY(-6px) scale(1.02);
+
+    box-shadow:
+        0 0 25px rgba(0,120,242,0.25);
+}
+
+.game-info{
+    position:relative;
+    z-index:2;
+}
+
+.sidebar-menu a.active{
+    color:white;
+
+    background:#1f1f25;
+
+    padding:12px;
+
+    border-radius:10px;
+}
+
+.hero-banner {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 50px;
+    cursor:pointer;
+}
+
+.hero-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(
+        to right,
+        rgba(0,0,0,0.9),
+        rgba(0,0,0,0.2)
+    );
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 60px;
+}
+
+.hero-title {
+    font-size: 58px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    width: 500px;
+    font-size: 20px;
+    color: #dddddd;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.hero-price {
+    color: #00ff99;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.hero-btn {
+    width: 220px;
+    padding: 16px;
+    border: none;
+    border-radius: 10px;
+
+    background-color: #0078f2;
+    color: white;
+
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.hero-btn:hover {
+    background-color: #0062c4;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo-img {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+}
+
+.library-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+.clear-btn{
+    background:crimson;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:14px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.clear-btn:hover{
+    opacity:0.85;
+}
+
+.cart-message{
+    background:#1f1f25;
+    color:#00ff99;
+
+    padding:15px 20px;
+
+    border-radius:10px;
+
+    margin-bottom:25px;
+
+    font-weight:600;
+}
+
+.cart-message{
+    background-color:#ff3b5c;
+    color:white;
+
+    padding:15px 22px;
+
+    border-radius:10px;
+
+    margin-bottom:25px;
+
+    display:inline-block;
+
+    font-size:16px;
+    font-weight:bold;
+
+    box-shadow:0 0 10px rgba(255,59,92,0.4);
+}
+
+.auth-page{
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#0d0d0f;
+}
+
+.auth-box{
+    width:380px;
+
+    background:#18181c;
+
+    padding:50px 40px;
+
+    border-radius:16px;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+.auth-logo{
+    width:70px;
+    margin-bottom:25px;
+}
+
+.auth-title{
+    font-size:15px;
+    color:#cccccc;
+
+    margin-bottom:30px;
+
+    letter-spacing:1px;
+}
+
+.auth-form{
+    width:100%;
+}
+
+.auth-input{
+    width:100%;
+
+    padding:14px;
+
+    margin-bottom:18px;
+
+    border:none;
+    outline:none;
+
+    border-radius:10px;
+
+    background:#232329;
+
+    color:white;
+
+    font-size:15px;
+}
+
+.auth-btn{
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#0078f2;
+
+    color:white;
+
+    font-size:16px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.auth-btn:hover{
+    background:#0062c4;
+}
+
+.auth-link{
+    margin-top:20px;
+
+    color:#999;
+
+    font-size:14px;
+}
+
+.auth-link a{
+    color:white;
+    text-decoration:none;
+}
+
+/* Checkout */
+
+.checkout-page{
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+
+    gap:40px;
+
+    padding:50px;
+
+    background:#0d0d0f;
+}
+
+.checkout-left,
+.checkout-right{
+    background:#18181c;
+
+    padding:35px;
+
+    border-radius:18px;
+}
+
+.checkout-left{
+    width:500px;
+}
+
+.checkout-right{
+    width:350px;
+}
+
+.checkout-title,
+.summary-title{
+    margin-bottom:25px;
+}
+
+.checkout-row{
+    display:flex;
+    gap:15px;
+}
+
+.summary-game{
+    display:flex;
+    justify-content:space-between;
+
+    margin-bottom:18px;
+
+    color:#ddd;
+}
+
+.summary-total{
+    margin-top:30px;
+
+    font-size:24px;
+    font-weight:bold;
+
+    color:#00ff99;
+}
+
+/* Success Page */
+
+.success-page{
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#0d0d0f;
+}
+
+.success-box{
+    width:500px;
+
+    background:#18181c;
+
+    padding:50px;
+
+    border-radius:20px;
+
+    text-align:center;
+}
+
+.success-icon{
+    width:90px;
+    height:90px;
+
+    margin:auto;
+    margin-bottom:25px;
+
+    border-radius:50%;
+
+    background:#00ff99;
+
+    color:black;
+
+    font-size:50px;
+    font-weight:bold;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.success-title{
+    font-size:38px;
+
+    margin-bottom:15px;
+}
+
+.success-text{
+    color:#bbbbbb;
+
+    margin-bottom:35px;
+
+    line-height:1.6;
+}
+
+.success-buttons{
+    display:flex;
+    flex-direction:column;
+
+    gap:15px;
+}
+
+.secondary-btn{
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2a2a2f;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+}
+
+.filter-box{
+
+    position:relative;
+}
+
+.filter-box select{
+
+    width:200px;
+
+    padding:12px 16px;
+
+    border-radius:12px;
+
+    border:1px solid #2d2d35;
+
+    background:#1f1f25;
+
+    color:white;
+
+    font-size:15px;
+
+    outline:none;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.filter-box select:hover{
+
+    border-color:#0078f2;
+}
+
+.game-link{
+
+    text-decoration:none;
+
+    color:white;
+}
+
+/* Game Details */
+
+.details-page{
+
+    min-height:100vh;
+
+    background:#0d0d0f;
+
+    padding:50px;
+}
+
+.back-btn{
+
+    display:inline-block;
+
+    margin-bottom:35px;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:16px;
+}
+
+.details-top{
+
+    display:flex;
+
+    gap:50px;
+
+    align-items:flex-start;
+}
+
+.details-image-box{
+
+    width:400px;
+}
+
+.details-image{
+
+    width:100%;
+
+    border-radius:20px;
+
+    box-shadow:
+        0 0 30px rgba(0,0,0,0.5);
+}
+
+.details-info{
+
+    flex:1;
+}
+
+.details-category{
+
+    display:inline-block;
+
+    background:#1f1f25;
+
+    padding:10px 18px;
+
+    border-radius:30px;
+
+    color:#bbbbbb;
+
+    margin-bottom:25px;
+}
+
+.details-title{
+
+    font-size:60px;
+
+    margin-bottom:20px;
+}
+
+.details-price{
+
+    font-size:34px;
+
+    color:#00ff99;
+
+    font-weight:bold;
+
+    margin-bottom:30px;
+}
+
+.details-description{
+
+    color:#cccccc;
+
+    line-height:1.8;
+
+    font-size:18px;
+
+    margin-bottom:35px;
+
+    max-width:700px;
+}
+
+.details-btn{
+
+    padding:16px 35px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#0078f2;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.details-btn:hover{
+
+    background:#0062c4;
+}
+
+/* =========================
+   EPIC STYLE GAME DETAILS
+========================= */
+
+.details-page{
+
+    background:#0d0d0f;
+
+    min-height:100vh;
+
+    padding:40px 60px;
+
+    color:white;
+}
+
+.back-btn{
+
+    display:inline-block;
+
+    margin-bottom:30px;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:16px;
+
+    transition:0.3s;
+}
+
+.back-btn:hover{
+
+    opacity:0.7;
+}
+
+.details-layout{
+
+    display:flex;
+
+    gap:40px;
+
+    align-items:flex-start;
+}
+
+/* LEFT SIDE */
+
+.details-left{
+
+    flex:2;
+}
+
+.slideshow-container{
+
+    width:100%;
+
+    height:580px;
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+    background:#18181c;
+
+    margin-bottom:20px;
+}
+
+.slide-image{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:0.3s;
+}
+
+/* THUMBNAILS */
+
+.thumbnail-row{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-bottom:40px;
+
+    overflow-x:auto;
+
+    padding-bottom:10px;
+}
+
+.thumb{
+
+    width:180px;
+
+    height:100px;
+
+    object-fit:cover;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    opacity:0.6;
+
+    transition:0.3s;
+
+    border:2px solid transparent;
+}
+
+.thumb:hover{
+
+    opacity:1;
+}
+
+.active-thumb{
+
+    opacity:1;
+
+    border:2px solid #0078f2;
+}
+
+/* DESCRIPTION */
+
+.details-description-box{
+
+    background:#18181c;
+
+    padding:30px;
+
+    border-radius:18px;
+}
+
+.details-description-box h2{
+
+    font-size:30px;
+
+    margin-bottom:20px;
+}
+
+.details-description-box p{
+
+    color:#cccccc;
+
+    line-height:1.9;
+
+    font-size:17px;
+}
+
+/* RIGHT SIDE */
+
+.details-right{
+
+    width:350px;
+
+    position:sticky;
+
+    top:30px;
+}
+
+.details-poster{
+
+    width:100%;
+
+    border-radius:20px;
+
+    margin-bottom:25px;
+
+    box-shadow:
+        0 0 30px rgba(0,0,0,0.5);
+}
+
+.details-genre{
+
+    display:inline-block;
+
+    padding:10px 18px;
+
+    background:#1f1f25;
+
+    border-radius:30px;
+
+    color:#cccccc;
+
+    margin-bottom:25px;
+}
+
+.details-price{
+
+    font-size:42px;
+
+    font-weight:bold;
+
+    color:#00ff99;
+
+    margin-bottom:30px;
+}
+
+/* BUTTONS */
+
+.buy-now-btn{
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#0078f2;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    margin-bottom:15px;
+
+    transition:0.3s;
+}
+
+.buy-now-btn:hover{
+
+    background:#0062c4;
+}
+
+.cart-btn{
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#2a2a32;
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.cart-btn:hover{
+
+    background:#3a3a45;
+}
